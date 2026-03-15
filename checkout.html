@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Checkout - Averlyn</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+    <header class="checkout-global-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <h1 class="logo-text">AVERLYN</h1>
+            </div>
+            <a href="index.html" class="cart-icon-link">
+                <svg viewBox="0 0 24 24" class="bag-icon"><path d="M19 7h-3V6a4 4 0 0 0-8 0v1H5a1 1 0 0 0-1 1v11a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V8a1 1 0 0 0-1-1zm-9-1a2 2 0 0 1 4 0v1h-4V6zm8 13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V9h2v1a1 1 0 0 0 2 0V9h4v1a1 1 0 0 0 2 0V9h2v10z" fill="currentColor"/></svg>
+            </a>
+        </div>
+    </header>
+
+    <div class="checkout-container">
+        <!-- Main Form Column -->
+        <main class="checkout-main">
+            <div class="main-content-wrapper">
+                <!-- Contact Section -->
+                <section class="checkout-section">
+                    <div class="section-header">
+                        <h2 class="section-title">Contact</h2>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" class="checkout-input">
+                    </div>
+                    <div class="checkbox-group">
+                        <label class="custom-checkbox">
+                            <input type="checkbox" checked>
+                            <span class="checkmark"></span>
+                            Email me with news and offers
+                        </label>
+                    </div>
+                </section>
+
+                <!-- Delivery Section -->
+                <section class="checkout-section">
+                    <h2 class="section-title">Delivery</h2>
+                    <div class="form-grid">
+                        <div class="form-group grid-full">
+                            <div class="select-field">
+                                <select class="checkout-input">
+                                    <option value="US">United States</option>
+                                    <option value="GB">United Kingdom</option>
+                                    <option value="CA">Canada</option>
+                                    <option value="AU">Australia</option>
+                                    <option value="DE">Germany</option>
+                                    <option value="FR">France</option>
+                                    <option value="NL">Netherlands</option>
+                                    <option value="SE">Sweden</option>
+                                    <option value="ES">Spain</option>
+                                    <option value="IT">Italy</option>
+                                    <option value="JP">Japan</option>
+                                    <option value="KR">South Korea</option>
+                                    <option value="SG">Singapore</option>
+                                    <option value="VN">Vietnam</option>
+                                    <option value="MY">Malaysia</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group grid-half">
+                                <input type="text" placeholder="First name (optional)" class="checkout-input">
+                            </div>
+                            <div class="form-group grid-half">
+                                <input type="text" placeholder="Last name" class="checkout-input">
+                            </div>
+                        </div>
+                        <div class="form-group grid-full">
+                            <input type="text" placeholder="Address" class="checkout-input">
+                        </div>
+                        <div class="form-group grid-full">
+                            <input type="text" placeholder="Apartment, suite, etc. (optional)" class="checkout-input">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group grid-half">
+                                <input type="text" placeholder="City" class="checkout-input">
+                            </div>
+                            <div class="form-group grid-half">
+                                <input type="text" placeholder="Postal code (optional)" class="checkout-input">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="checkbox-group mt-15">
+                        <label class="custom-checkbox">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            Text me with news and offers
+                        </label>
+                    </div>
+                </section>
+
+                <!-- Shipping Method Section -->
+                <section class="checkout-section">
+                    <h2 class="section-title">Shipping method</h2>
+                    <div class="shipping-options-box">
+                        <label class="shipping-option selected">
+                            <div class="option-left">
+                                <input type="radio" name="ship-method" checked>
+                                <span class="radio-dot"></span>
+                                <span class="method-text">Standard Shipping & Insurance</span>
+                            </div>
+                            <span class="method-price">FREE</span>
+                        </label>
+                        <label class="shipping-option">
+                            <div class="option-left">
+                                <input type="radio" name="ship-method">
+                                <span class="radio-dot"></span>
+                                <span class="method-text">Expedited Shipping & Insurance</span>
+                            </div>
+                            <span class="method-price">$24.99</span>
+                        </label>
+                    </div>
+                </section>
+
+                <!-- Payment Section -->
+                <section class="checkout-section">
+                    <h2 class="section-title">Payment</h2>
+                    <p class="section-subtitle">All transactions are secure and encrypted.</p>
+                    <div class="payment-box">
+                        <div class="payment-method credit-card selected">
+                            <div class="method-header">
+                                <label class="radio-label">
+                                    <input type="radio" name="pay-method" checked>
+                                    <span class="radio-dot"></span>
+                                    <span>Credit card</span>
+                                </label>
+                                <div class="payment-badges">
+                                    <img src="https://raw.githubusercontent.com/activemerchant/payment_icons/master/app/assets/images/payment_icons/visa.svg" height="20">
+                                    <img src="https://raw.githubusercontent.com/activemerchant/payment_icons/master/app/assets/images/payment_icons/master.svg" height="20">
+                                    <img src="https://raw.githubusercontent.com/activemerchant/payment_icons/master/app/assets/images/payment_icons/american_express.svg" height="20">
+                                    <span class="more-badge" style="font-size: 11px; color: #666; background: #f4f4f4; padding: 2px 4px; border-radius: 3px; border: 1px solid #e1e1e1;">+5</span>
+                                </div>
+                            </div>
+                            <div class="method-form active">
+                                <div class="card-inputs">
+                                    <div class="field-full icon-right">
+                                        <input type="text" placeholder="Card number" class="checkout-input" id="cardNumberInput" inputmode="numeric" autocomplete="cc-number">
+                                        <img class="field-icon card-brand-icon" id="cardBrandIcon" alt="Card brand" />
+                                    </div>
+                                    <div class="field-half">
+                                        <input type="text" placeholder="Expiration date (MM / YY)" class="checkout-input">
+                                    </div>
+                                    <div class="field-half icon-right">
+                                        <input type="text" placeholder="Security code" class="checkout-input">
+                                        <svg viewBox="0 0 24 24" class="field-icon"><circle cx="12" cy="12" r="10" fill="none" stroke="#333" stroke-width="2"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3m0 5v0" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round"/></svg>
+                                    </div>
+                                    <div class="field-full">
+                                        <input type="text" placeholder="Name on card" class="checkout-input">
+                                    </div>
+                                </div>
+                                <div class="checkbox-group mt-15">
+                                    <label class="custom-checkbox">
+                                        <input type="checkbox" checked id="billingToggle">
+                                        <span class="checkmark"></span>
+                                        Use shipping address as billing address
+                                    </label>
+                                </div>
+
+                                <div class="billing-address" id="billingAddress">
+                                    <h3 class="billing-title">Billing address</h3>
+                                    <div class="form-grid">
+                                        <div class="form-group grid-full">
+                                            <div class="select-field">
+                                                <select class="checkout-input">
+                                                    <option value="US">United States</option>
+                                                    <option value="GB">United Kingdom</option>
+                                                    <option value="CA">Canada</option>
+                                                    <option value="AU">Australia</option>
+                                                    <option value="DE">Germany</option>
+                                                    <option value="FR">France</option>
+                                                    <option value="NL">Netherlands</option>
+                                                    <option value="SE">Sweden</option>
+                                                    <option value="ES">Spain</option>
+                                                    <option value="IT">Italy</option>
+                                                    <option value="JP">Japan</option>
+                                                    <option value="KR">South Korea</option>
+                                                    <option value="SG">Singapore</option>
+                                                    <option value="VN">Vietnam</option>
+                                                    <option value="MY">Malaysia</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="form-row">
+                                            <div class="form-group grid-half">
+                                                <input type="text" placeholder="First name (optional)" class="checkout-input">
+                                            </div>
+                                            <div class="form-group grid-half">
+                                                <input type="text" placeholder="Last name" class="checkout-input">
+                                            </div>
+                                        </div>
+                                        <div class="form-group grid-full">
+                                            <input type="text" placeholder="Address" class="checkout-input">
+                                        </div>
+                                        <div class="form-group grid-full">
+                                            <input type="text" placeholder="Apartment, suite, etc. (optional)" class="checkout-input">
+                                        </div>
+                                        <div class="form-row">
+                                            <div class="form-group grid-half">
+                                                <input type="text" placeholder="City" class="checkout-input">
+                                            </div>
+                                            <div class="form-group grid-half">
+                                                <input type="text" placeholder="Postal code (optional)" class="checkout-input">
+                                            </div>
+                                        </div>
+                                        <div class="form-group grid-full icon-right">
+                                            <input type="text" placeholder="Phone (optional)" class="checkout-input">
+                                            <svg viewBox="0 0 24 24" class="field-icon"><circle cx="12" cy="12" r="10" fill="none" stroke="#333" stroke-width="2"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3m0 5v0" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round"/></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="checkout-form-footer">
+                    <button class="btn-pay-now">Pay now</button>
+                    <div class="policy-links">
+                        <a href="#">Refund policy</a>
+                        <a href="#">Privacy policy</a>
+                        <a href="#">Terms of service</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Sidebar Summary Column -->
+        <aside class="checkout-sidebar">
+            <button class="order-summary-toggle" type="button">
+                <span class="order-summary-label">
+                    Order summary
+                    <span class="order-summary-caret"></span>
+                </span>
+                <span class="order-summary-total" id="orderSummaryTotal">$0.00</span>
+            </button>
+            <div class="sidebar-wrapper">
+                <div id="checkoutItems" class="checkout-items">
+                    <!-- Populated by JS -->
+                </div>
+
+                <div class="discount-area">
+                    <input type="text" placeholder="Discount code or gift card" class="checkout-input">
+                    <button class="btn-apply-code">Apply</button>
+                </div>
+
+                <div class="summary-final">
+                    <div class="summary-line">
+                        <span>Subtotal</span>
+                        <span id="summarySubtotal">$0.00</span>
+                    </div>
+                    <div class="summary-line">
+                        <span>Shipping</span>
+                        <span id="summaryShipping">Free</span>
+                    </div>
+                    <div class="summary-line total-line">
+                        <span class="total-label">Total</span>
+                        <div class="total-price-box">
+                            <span class="currency-code">USD</span>
+                            <span id="summaryTotal">$0.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script>
+        const cart = JSON.parse(localStorage.getItem('cart')) || [];
+        const itemsList = document.getElementById('checkoutItems');
+        const subtotalEl = document.getElementById('summarySubtotal');
+        const totalEl = document.getElementById('summaryTotal');
+        const orderSummaryTotalEl = document.getElementById('orderSummaryTotal');
+
+        function initCheckout() {
+            if (cart.length === 0) return;
+            
+            let html = '';
+            let subtotal = 0;
+
+            cart.forEach(item => {
+                const itemTotal = parseFloat(item.price) * item.quantity;
+                subtotal += itemTotal;
+                html += `
+                    <div class="checkout-item-row">
+                        <div class="item-visual">
+                            <img src="${item.image}" alt="">
+                            <span class="item-count-badge">${item.quantity}</span>
+                        </div>
+                        <div class="item-description">
+                            <p class="item-title">${item.name}</p>
+                            <p class="item-variant">${item.size} / ${item.inscription}</p>
+                        </div>
+                        <div class="item-final-price">$${itemTotal.toFixed(2)}</div>
+                    </div>
+                `;
+            });
+
+            itemsList.innerHTML = html;
+            subtotalEl.textContent = `$${subtotal.toFixed(2)}`;
+            totalEl.textContent = `${subtotal.toFixed(2)}`;
+            if (orderSummaryTotalEl) {
+                orderSummaryTotalEl.textContent = `${subtotal.toFixed(2)}`;
+            }
+        }
+
+        if ('scrollRestoration' in history) {
+            history.scrollRestoration = 'manual';
+        }
+        initCheckout();
+        window.addEventListener('load', () => window.scrollTo(0, 0));
+
+        const shippingOptions = document.querySelectorAll('.shipping-option');
+        shippingOptions.forEach(option => {
+            option.addEventListener('click', () => {
+                shippingOptions.forEach(item => item.classList.remove('selected'));
+                option.classList.add('selected');
+                const radio = option.querySelector('input[type="radio"]');
+                if (radio) radio.checked = true;
+            });
+        });
+
+        const billingToggle = document.getElementById('billingToggle');
+        const billingAddress = document.getElementById('billingAddress');
+
+        if (billingToggle && billingAddress) {
+            const toggleBilling = () => {
+                billingAddress.classList.toggle('active', !billingToggle.checked);
+            };
+            billingToggle.addEventListener('change', toggleBilling);
+            toggleBilling();
+        }
+
+        const orderSummaryToggle = document.querySelector('.order-summary-toggle');
+        const sidebarWrapper = document.querySelector('.checkout-sidebar .sidebar-wrapper');
+
+        if (orderSummaryToggle && sidebarWrapper) {
+            const toggleSummary = () => {
+                sidebarWrapper.classList.toggle('collapsed');
+                orderSummaryToggle.classList.toggle('expanded');
+            };
+            if (window.innerWidth <= 1000) {
+                sidebarWrapper.classList.add('collapsed');
+            }
+            orderSummaryToggle.addEventListener('click', toggleSummary);
+            window.addEventListener('resize', () => {
+                if (window.innerWidth > 1000) {
+                    sidebarWrapper.classList.remove('collapsed');
+                    orderSummaryToggle.classList.remove('expanded');
+                }
+            });
+        }
+
+        const cardNumberInput = document.getElementById('cardNumberInput');
+        const cardBrandIcon = document.getElementById('cardBrandIcon');
+
+        if (cardNumberInput && cardBrandIcon) {
+            const brandAssets = {
+                visa: 'https://raw.githubusercontent.com/activemerchant/payment_icons/master/app/assets/images/payment_icons/visa.svg',
+                mastercard: 'https://raw.githubusercontent.com/activemerchant/payment_icons/master/app/assets/images/payment_icons/master.svg',
+                amex: 'https://raw.githubusercontent.com/activemerchant/payment_icons/master/app/assets/images/payment_icons/american_express.svg',
+                discover: 'https://raw.githubusercontent.com/activemerchant/payment_icons/master/app/assets/images/payment_icons/discover.svg',
+                jcb: 'https://raw.githubusercontent.com/activemerchant/payment_icons/master/app/assets/images/payment_icons/jcb.svg',
+                diners: 'https://raw.githubusercontent.com/activemerchant/payment_icons/master/app/assets/images/payment_icons/diners_club.svg',
+                unionpay: 'https://raw.githubusercontent.com/activemerchant/payment_icons/master/app/assets/images/payment_icons/unionpay.svg',
+                maestro: 'https://raw.githubusercontent.com/activemerchant/payment_icons/master/app/assets/images/payment_icons/maestro.svg'
+            };
+
+            const detectBrand = (value) => {
+                const cleaned = value.replace(/\D/g, '');
+                if (/^4/.test(cleaned)) return 'visa';
+                if (/^(5[1-5]|2[2-7])/.test(cleaned)) return 'mastercard';
+                if (/^3[47]/.test(cleaned)) return 'amex';
+                if (/^6(011|5|4[4-9])/.test(cleaned)) return 'discover';
+                if (/^35/.test(cleaned)) return 'jcb';
+                if (/^3(0[0-5]|[68])/.test(cleaned)) return 'diners';
+                if (/^62/.test(cleaned)) return 'unionpay';
+                if (/^(50|5[6-9]|6[0-9])/.test(cleaned)) return 'maestro';
+                return null;
+            };
+
+            const updateBrand = () => {
+                const brand = detectBrand(cardNumberInput.value);
+                if (brand && brandAssets[brand]) {
+                    cardBrandIcon.src = brandAssets[brand];
+                    cardBrandIcon.classList.add('visible');
+                } else {
+                    cardBrandIcon.removeAttribute('src');
+                    cardBrandIcon.classList.remove('visible');
+                }
+            };
+
+            cardNumberInput.addEventListener('input', updateBrand);
+            updateBrand();
+        }
+    </script>
+</body>
+</html>
